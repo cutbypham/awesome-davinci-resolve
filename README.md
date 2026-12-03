@@ -52,3 +52,4 @@ Any valuable resources related to Resolve are welcome for contribution, includin
 - [SoundQ](https://www.prosoundeffects.com/soundq/) good free plan sound effects manager
 - [DaVinci Resolve Keyboard Shortcut Training and Cheat Sheets](https://hkeys.app/apps/davinci-resolve) - printable cheat sheet per page, plus a drill that quizzes you on the shortcuts
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free browser-local WebCodecs audio visualizer exporting 1080p MP4, WebM, transparent RGBA PNG-in-MOV overlays, and flat-fill vector SVG directly for DaVinci Resolve timelines (zero uploads).
+- [Timestamped Paper Edit](https://kit.chcbz.net/tools/srt-paper-edit/) - Turn a numbered SRT into a list of quotes with cue start times for selecting interview bites. Works locally in the browser; no account needed.
