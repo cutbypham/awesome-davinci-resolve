@@ -32,15 +32,12 @@ Any valuable resources related to Resolve are welcome for contribution, includin
 
 - [Animated textures](https://www.premiumbeat.com/blog/free-animated-textures/)
 - [cinepacks free stuff](https://cinepacks.store/collections/free-packs)
-- [VHS Filter](https://vhsfilter.com/) - Browser tool with a free tier for adding tape noise, scanlines, and timestamps to photos or short clips.
 
 ### Sound
 
 > ROYALTY FREE
 
-- r/loopkits: https://www.reddit.com/r/loopkits/search/?q=Royalty+Free
 - [Soundza](https://soundza.com): free sound effects, music loops and ambience, free for commercial use with no attribution needed
-- [DailySounds](https://dailysounds.org/?ref=davinci): free sound effects (MP3/WAV/OGG, no account), free for commercial use with credit optional
 
 ### YouTube
 > most people on youtube try to sell you something, but at least they provide good value in their videos
@@ -49,6 +46,5 @@ Any valuable resources related to Resolve are welcome for contribution, includin
 ## Tools
 
 - <https://getyarn.io/yarn-find> search for word or phrase for tv, movies, and music clips
+- [sfxlib](https://github.com/cutbypham/sfxlib) Find the sound. Drop the sound. Move on.
 - [SoundQ](https://www.prosoundeffects.com/soundq/) good free plan sound effects manager
-- [DaVinci Resolve Keyboard Shortcut Training and Cheat Sheets](https://hkeys.app/apps/davinci-resolve) - printable cheat sheet per page, plus a drill that quizzes you on the shortcuts
-- [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free browser-local WebCodecs audio visualizer exporting 1080p MP4, WebM, transparent RGBA PNG-in-MOV overlays, and flat-fill vector SVG directly for DaVinci Resolve timelines (zero uploads).
