@@ -48,3 +48,4 @@ Any valuable resources related to Resolve are welcome for contribution, includin
 - <https://getyarn.io/yarn-find> search for word or phrase for tv, movies, and music clips
 - [sfxlib](https://github.com/cutbypham/sfxlib) Find the sound. Drop the sound. Move on.
 - [SoundQ](https://www.prosoundeffects.com/soundq/) good free plan sound effects manager
+- [LocalFileKit](https://www.getlocalfilekit.com/) free in-browser video and audio utilities: compress video, convert MOV/MKV/WebM to MP4, extract audio to MP3 or WAV, video to GIF. Files are processed on your own device, no upload or signup
