@@ -6,10 +6,6 @@ Any valuable resources related to Resolve are welcome for contribution, includin
 > **100% free plugins & free tiers only** (no paid trials).
 > Pull requests are currently paused due to AI spam. To submit, email `cutbypham@gmail.com` instead.
 
-## Inbox
-
-> Place items here until they can be categorized, or if you're unsure where to put them
-
 ## Plugin
 
 - [Snap Captions](https://ko-fi.com/s/67e49a15e7): Snap Captions is designed to make creating fancy captions faster and easier than ever before!
