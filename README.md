@@ -4,7 +4,7 @@ Any valuable resources related to Resolve are welcome for contribution, includin
 
 > [!CAUTION]
 > **100% free plugins & free tiers only** (no paid trials).
-> Pull requests are currently paused due to AI spam. To submit a plugin, email `cutbypham@gmail.com` instead.
+> Pull requests are currently paused due to AI spam. To submit, email `cutbypham@gmail.com` instead.
 
 ## Inbox
 
