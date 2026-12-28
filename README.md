@@ -45,7 +45,6 @@ Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` f
 
 - [Yarn](https://getyarn.io/yarn-find) — Search TV, movie, and music clips by word or phrase.
 - [sfxlib](https://github.com/cutbypham/sfxlib) — Find the sound. Drop the sound. Move on.
-- [SoundQ](https://www.prosoundeffects.com/soundq/) — SFX manager with a solid free plan.
 
 ## YouTube
 
