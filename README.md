@@ -23,6 +23,7 @@ Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` f
 | :---: | :--- | :--- |
 | <img src="previews/chat-bubble.png" width="240" alt="chat bubble preview"> | **Effect:** [chat bubble](templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) | Animated message bubble overlay (swap in your own avatar image). |
 | <img src="previews/wide-vignette.png" width="240" alt="wide vignette preview"> | **Effect:** [wide vignette](templates/Edit/Effects/cbp%20-%20wide%20vignette.setting) | Soft oval vignette with darkness, edge blur & subtle fringing. |
+| <img src="previews/blanking.png" width="240" alt="blanking preview"> | **Generator:** [blanking](templates/Edit/Generators/cbp%20-%20blanking.setting) | Letterbox & pillarbox bars (2.39:1, 2.35:1, 2:1, 1.85:1, 4:3, 1:1, 9:16, 4:5, Custom) + corner radius & soft edge. |
 | <img src="previews/eyes-closing.gif" width="240" alt="eyes closing preview"> | **Transition:** [eyes closing](templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) | Eyelid-blink transition into black with soft blur & aberration. |
 | <img src="previews/eyes-opening.gif" width="240" alt="eyes opening preview"> | **Transition:** [eyes opening](templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting) | Reverse wake-up blink transition with exposure flash. |
 | <img src="previews/big-face-funny.png" width="240" alt="big face funny preview"> | **Bundle (`.drfx`):** [big face funny](templates/cbp%20-%20big%20face%20funny.drfx) | Radial face bulge/warp for quick comedic reaction punch-ins. |
