@@ -24,7 +24,6 @@ Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` f
 | Preview | Template | Description |
 | :---: | :--- | :--- |
 | <img src="previews/chat-bubble.png" width="240" alt="chat bubble preview"> | **Effect:** [chat bubble](templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) | Animated message bubble overlay (swap in your own avatar image). |
-| <img src="previews/telescope.png" width="240" alt="telescope preview"> | **Effect:** [telescope](templates/Edit/Effects/cbp%20-%20telescope.setting) | Binocular/telescope POV mask with edge blur and chromatic prism rim. |
 | <img src="previews/wide-vignette.png" width="240" alt="wide vignette preview"> | **Effect:** [wide vignette](templates/Edit/Effects/cbp%20-%20wide%20vignette.setting) | Soft oval vignette with darkness, edge blur & subtle fringing. |
 | <img src="previews/eyes-closing.gif" width="240" alt="eyes closing preview"> | **Transition:** [eyes closing](templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) | Eyelid-blink transition into black with soft blur & aberration. |
 | <img src="previews/eyes-opening.gif" width="240" alt="eyes opening preview"> | **Transition:** [eyes opening](templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting) | Reverse wake-up blink transition with exposure flash. |
