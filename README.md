@@ -17,7 +17,12 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 
   <img src="https://raw.githubusercontent.com/Srcanesen/ClipDock/main/docs/assets/clipdock-demo.gif" width="500" alt="ClipDock demo">
 - [Magic Animation](https://magic-toolkit.com/magicanimate) — Animate clips and titles on the timeline without keyframes.
+
+  <img src="previews/magic-animate.png" width="500" alt="Magic Animation preview">
+
 - [Magic Zoom](https://magic-toolkit.com/magiczoom) — Smooth zoom and motion-blur utility without manual keyframing.
+
+  <img src="previews/magic-zoom.png" width="500" alt="Magic Zoom preview">
 
 ## Custom Templates
 
@@ -45,6 +50,8 @@ Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` f
 
   <img src="https://www.premiumbeat.com/blog/wp-content/uploads/2020/10/free-gritty-textures-cover.jpg" width="500" alt="Animated Textures demo">
 - [Cinepacks Free Packs](https://cinepacks.store/collections/free-packs) — Free sample overlays, transitions, LUTs, and film FX.
+
+  <img src="previews/cinepacks.png" width="500" alt="Cinepacks Free Packs preview">
 
 ## Sound (Royalty-Free)
 
