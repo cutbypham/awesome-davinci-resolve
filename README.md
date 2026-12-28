@@ -19,15 +19,18 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 
 Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` files into `Fusion/Templates/` (or double-click to install), and `.setting` files into the matching `Edit/` subfolder.
 
-| Preview | Template | Description |
-| :---: | :--- | :--- |
-| <img src="previews/chat-bubble.png" width="240" alt="chat bubble preview"> | **Effect:** [chat bubble](templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) | Animated message bubble overlay (swap in your own avatar image). |
-| <img src="previews/wide-vignette.png" width="240" alt="wide vignette preview"> | **Effect:** [wide vignette](templates/Edit/Effects/cbp%20-%20wide%20vignette.setting) | Soft oval vignette with darkness, edge blur & subtle fringing. |
-| <img src="previews/blanking.png" width="240" alt="blanking preview"> | **Generator:** [blanking](templates/Edit/Generators/cbp%20-%20blanking.setting) | Letterbox & pillarbox bars (2.39:1, 2.35:1, 2:1, 1.85:1, 4:3, 1:1, 9:16, 4:5, Custom) + corner radius & soft edge. |
-| <img src="previews/eyes-closing.gif" width="240" alt="eyes closing preview"> | **Transition:** [eyes closing](templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) | Eyelid-blink transition into black with soft blur & aberration. |
-| <img src="previews/eyes-opening.gif" width="240" alt="eyes opening preview"> | **Transition:** [eyes opening](templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting) | Reverse wake-up blink transition with exposure flash. |
-| <img src="previews/big-face-funny.png" width="240" alt="big face funny preview"> | **Bundle (`.drfx`):** [big face funny](templates/cbp%20-%20big%20face%20funny.drfx) | Radial face bulge/warp for quick comedic reaction punch-ins. |
-| <img src="previews/monochrome.png" width="240" alt="monochrome preview"> | **Bundle (`.drfx`):** [monochrome](templates/cbp%20-%20monochrome.drfx) | One-click black & white effect with a single saturation slider. |
+- **Download all:** [Repository ZIP](https://github.com/cutbypham/awesome-davinci-resolve/archive/refs/heads/main.zip) (extract `templates/` into `Fusion/Templates/`)
+- *Tip: for `.setting` files, right-click **Download** → **Save link as…** if your browser opens it as text.*
+
+| Preview | Template | Description | Download |
+| :---: | :--- | :--- | :---: |
+| <img src="previews/chat-bubble.png" width="240" alt="chat bubble preview"> | **Effect:** [chat bubble](templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) | Animated message bubble overlay (swap in your own avatar image). | [Download](https://raw.githubusercontent.com/cutbypham/awesome-davinci-resolve/main/templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) |
+| <img src="previews/wide-vignette.png" width="240" alt="wide vignette preview"> | **Effect:** [wide vignette](templates/Edit/Effects/cbp%20-%20wide%20vignette.setting) | Soft oval vignette with darkness, edge blur & subtle fringing. | [Download](https://raw.githubusercontent.com/cutbypham/awesome-davinci-resolve/main/templates/Edit/Effects/cbp%20-%20wide%20vignette.setting) |
+| <img src="previews/blanking.png" width="240" alt="blanking preview"> | **Generator:** [blanking](templates/Edit/Generators/cbp%20-%20blanking.setting) | Letterbox & pillarbox bars (2.39:1, 2.35:1, 2:1, 1.85:1, 4:3, 1:1, 9:16, 4:5, Custom) + corner radius & soft edge. | [Download](https://raw.githubusercontent.com/cutbypham/awesome-davinci-resolve/main/templates/Edit/Generators/cbp%20-%20blanking.setting) |
+| <img src="previews/eyes-closing.gif" width="240" alt="eyes closing preview"> | **Transition:** [eyes closing](templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) | Eyelid-blink transition into black with soft blur & aberration. | [Download](https://raw.githubusercontent.com/cutbypham/awesome-davinci-resolve/main/templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) |
+| <img src="previews/eyes-opening.gif" width="240" alt="eyes opening preview"> | **Transition:** [eyes opening](templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting) | Reverse wake-up blink transition with exposure flash. | [Download](https://raw.githubusercontent.com/cutbypham/awesome-davinci-resolve/main/templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting) |
+| <img src="previews/big-face-funny.png" width="240" alt="big face funny preview"> | **Bundle (`.drfx`):** [big face funny](templates/cbp%20-%20big%20face%20funny.drfx) | Radial face bulge/warp for quick comedic reaction punch-ins. | [Download](https://raw.githubusercontent.com/cutbypham/awesome-davinci-resolve/main/templates/cbp%20-%20big%20face%20funny.drfx) |
+| <img src="previews/monochrome.png" width="240" alt="monochrome preview"> | **Bundle (`.drfx`):** [monochrome](templates/cbp%20-%20monochrome.drfx) | One-click black & white effect with a single saturation slider. | [Download](https://raw.githubusercontent.com/cutbypham/awesome-davinci-resolve/main/templates/cbp%20-%20monochrome.drfx) |
 
 ## Visual
 
