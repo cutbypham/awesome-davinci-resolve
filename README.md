@@ -46,6 +46,8 @@ Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` f
 - [Yarn](https://getyarn.io/yarn-find) — Search TV, movie, and music clips by word or phrase.
 - [sfxlib](https://github.com/cutbypham/sfxlib) — Find the sound. Drop the sound. Move on.
 
+  <img src="https://raw.githubusercontent.com/cutbypham/sfxlib/main/assets/demo.jpg" width="600" alt="sfxlib demo">
+
 ## YouTube
 
 - [Editor Josh](https://www.youtube.com/@TheEditorJosh) — Video editing breakdowns, pacing/retention psychology, and freelance tips.
