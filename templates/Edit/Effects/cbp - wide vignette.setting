@@ -1,0 +1,166 @@
+{
+	Tools = ordered() {
+		WideVignette = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				MainInput1 = InstanceInput {
+					SourceOp = "PrismBlur1",
+					Source = "Source",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Ellipse1",
+					Source = "Width",
+					Name = "Size X",
+					Default = 0.9,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Ellipse1",
+					Source = "Height",
+					Name = "Size Y",
+					Default = 1.36,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Ellipse1",
+					Source = "SoftEdge",
+					Name = "Edge Softness",
+					Default = 0.16,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Ellipse1",
+					Source = "BorderWidth",
+					Name = "Thickness",
+					Default = 0,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Merge1",
+					Source = "Blend",
+					Name = "Darkness",
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Ellipse1",
+					Source = "Center",
+					Name = "Center",
+				},
+				Input7 = InstanceInput {
+					SourceOp = "PrismBlur1",
+					Source = "AberrationStrength",
+					Name = "Edge Fringing",
+					Default = 0.15,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "PrismBlur1",
+					Source = "AberrationDistance",
+					Name = "Fringe Spread",
+					Default = 0.012,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "PrismBlur1",
+					Source = "BlurStrength",
+					Name = "Edge Blur",
+					Default = 0.05,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Merge1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 220, 49.5 },
+				Flags = {
+					AllowPan = false,
+					AutoSnap = true,
+					RemoveRouters = true,
+				},
+				Size = { 460, 180, 230, 24 },
+				Direction = "Horizontal",
+				PipeStyle = "Direct",
+				Scale = 1,
+				Offset = { 0, 0 },
+			},
+			Tools = ordered() {
+				PrismBlur1 = ofx.com.blackmagicdesign.resolvefx.PrismBlur {
+					CtrlWShown = false,
+					Inputs = {
+						refreshTrigger = Input {
+							Value = Number {
+								Value = 1,
+							},
+						},
+						CenterXPos = Input { Value = 0.5, },
+						CenterYPos = Input { Value = 0.5, },
+						xyPosition = Input { Value = { 0.5, 0.5 }, },
+						BlurStrength = Input { Value = 0.05, },
+						AberrationDistance = Input { Value = 0.012, },
+						AberrationStrength = Input { Value = 0.15, },
+						VignetteSize = Input { Value = 0.42, },
+						VignetteSharpness = Input { Value = 3, },
+						BlendAmount = Input { Value = 0, },
+						isUseLegacyPosition = Input { Value = 0, },
+						blendGroup = Input { Value = 0, },
+						blendIn = Input { Value = 1, },
+						blend = Input { Value = 0, },
+						ignoreContentShape = Input { Value = 0, },
+						legacyIsProcessRGBOnly = Input { Value = 0, },
+						IsNoTemporalFramesReqd = Input { Value = 0, },
+						srcProcessingAlphaMode = Input { Value = -1, },
+						dstProcessingAlphaMode = Input { Value = -1, },
+						resolvefxVersion = Input { Value = "2.3", },
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, 49.5 }, },
+				},
+				Ellipse1 = EllipseMask {
+					CtrlWShown = false,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Value = 0.16, },
+						BorderWidth = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.5 }, },
+						Width = Input { Value = 0.9, },
+						Height = Input { Value = 1.36, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, -16.5 }, },
+				},
+				Background1 = Background {
+					CtrlWShown = false,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1",
+							Source = "Mask",
+						},
+						ApplyMaskInverted = Input { Value = 1, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0, },
+						TopLeftGreen = Input { Value = 0, },
+						TopLeftBlue = Input { Value = 0, },
+						TopLeftAlpha = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 16.5 }, },
+				},
+				Merge1 = Merge {
+					CtrlWShown = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "PrismBlur1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Background1",
+							Source = "Output",
+						},
+						Blend = Input { Value = 1, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 49.5 }, },
+				},
+			},
+		},
+	},
+}

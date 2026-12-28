@@ -1,0 +1,264 @@
+{
+	Tools = ordered() {
+		CbpEyesClosing = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				MainInput1 = InstanceInput {
+					SourceOp = "Input1Router",
+					Source = "Input",
+				},
+				MainInput2 = InstanceInput {
+					SourceOp = "EyeMerge",
+					Source = "Background",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "EyeBlurAnim",
+					Source = "Scale",
+					Name = "Blur Amount",
+					Default = 28,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "EyeMaskWidthAnim",
+					Source = "Offset",
+					Name = "Eye Width",
+					Default = 2.8,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "EyeMask",
+					Source = "SoftEdge",
+					Name = "Eyelid Softness",
+					Default = 0.09,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "EyePrismBlurAnim",
+					Source = "Scale",
+					Name = "Prism Blur Strength",
+					Default = 0.45,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "EyePrismAberrationAnim",
+					Source = "Scale",
+					Name = "Prism Aberration",
+					Default = 0.08,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "FinalDissolve",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Input1Router = PipeRouter {
+					CtrlWZoom = false,
+					ViewInfo = PipeRouterInfo { Pos = { 100, 180 } },
+				},
+				EyeBlur = Blur {
+					CtrlWZoom = false,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Input1Router",
+							Source = "Output",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						LockXY = Input { Value = 1, },
+						XBlurSize = Input {
+							SourceOp = "EyeBlurAnim",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 200, 100 } },
+				},
+				EyeBlurAnim = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quad" }, },
+						EaseOut = Input { Value = FuID { "Cubic" }, },
+						Lookup = Input {
+							SourceOp = "EyeBlurAnimLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 28, },
+						Offset = Input { Value = 0, },
+					},
+				},
+				EyeBlurAnimLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				EyeMask = EllipseMask {
+					CtrlWZoom = false,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Value = 0.09, },
+						Invert = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						Width = Input {
+							SourceOp = "EyeMaskWidthAnim",
+							Source = "Value",
+						},
+						Height = Input {
+							SourceOp = "EyeMaskHeightAnim",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 400, 20 } },
+				},
+				EyeMaskWidthAnim = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quad" }, },
+						EaseOut = Input { Value = FuID { "Cubic" }, },
+						Lookup = Input {
+							SourceOp = "EyeBlurAnimLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1.45, },
+						Offset = Input { Value = 2.8, },
+					},
+				},
+				EyeMaskHeightAnim = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Curve = Input { Value = FuID { "Custom" }, },
+						Lookup = Input {
+							SourceOp = "EyeMaskHeightLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 1, },
+						Offset = Input { Value = 0, },
+					},
+				},
+				EyeMaskHeightLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 2.8, RH = { 0.28, 2.8 } },
+							[0.65] = { 0.1, LH = { 0.45, 0.22 }, RH = { 0.8, 0.02 } },
+							[1] = { 0, LH = { 0.8, 0 } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				EyePrismBlur = ofx.com.blackmagicdesign.resolvefx.prismblur {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input {
+							SourceOp = "EyeBlur",
+							Source = "Output",
+						},
+						xyPosition = Input { Value = { 0.5, 0.5 }, },
+						BlurStrength = Input {
+							SourceOp = "EyePrismBlurAnim",
+							Source = "Value",
+						},
+						AberrationDistance = Input {
+							SourceOp = "EyePrismAberrationAnim",
+							Source = "Value",
+						},
+						AberrationStrength = Input { Value = 0.65, },
+						VignetteSize = Input { Value = 0.1, },
+						VignetteSharpness = Input { Value = 5, },
+						BlendAmount = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 300, 100 } },
+				},
+				EyePrismBlurAnim = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quad" }, },
+						EaseOut = Input { Value = FuID { "Cubic" }, },
+						Lookup = Input {
+							SourceOp = "EyeBlurAnimLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.45, },
+						Offset = Input { Value = 0, },
+					},
+				},
+				EyePrismAberrationAnim = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quad" }, },
+						EaseOut = Input { Value = FuID { "Cubic" }, },
+						Lookup = Input {
+							SourceOp = "EyeBlurAnimLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.08, },
+						Offset = Input { Value = 0, },
+					},
+				},
+				EyeMerge = Merge {
+					CtrlWZoom = false,
+					Inputs = {
+						Foreground = Input {
+							SourceOp = "EyePrismBlur",
+							Source = "Output",
+						},
+						EffectMask = Input {
+							SourceOp = "EyeMask",
+							Source = "Mask",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 400, 100 } },
+				},
+				FinalDissolve = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CtrlWZoom = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Input1Router",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "EyeMerge",
+							Source = "Output",
+						},
+						Mix = Input {
+							SourceOp = "FinalFadeAnim",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, 100 } },
+				},
+				FinalFadeAnim = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Curve = Input { Value = FuID { "Custom" }, },
+						Lookup = Input {
+							SourceOp = "FinalFadeLookup",
+							Source = "Value",
+						},
+					},
+				},
+				FinalFadeLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.15, 0 } },
+							[0.4] = { 1, LH = { 0.25, 1 }, RH = { 0.6, 1 } },
+							[1] = { 1, LH = { 0.8, 1 } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+			},
+		}
+	},
+	ActiveTool = "CbpEyesClosing"
+}

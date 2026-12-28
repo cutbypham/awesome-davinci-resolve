@@ -1,0 +1,448 @@
+{
+	Tools = ordered() {
+		Outline = GroupOperator {
+			Inputs = ordered() {
+				MainInput1 = InstanceInput {
+					SourceOp = "PipeRouter1",
+					Source = "Input",
+				},
+				InputBorderWidth = InstanceInput {
+					SourceOp = "ErodeDilate1",
+					Source = "XAmount",
+					Name = "Outline Width",
+					MinScale = -0.02,
+					MaxScale = 0.02,
+				},
+				InputOutlineFilter = InstanceInput {
+					SourceOp = "ErodeDilate1",
+					Source = "Filter",
+					Name = "Filter",
+					Default = 3,
+				},
+				InputBorderSoftness = InstanceInput {
+					SourceOp = "Bitmap1",
+					Source = "SoftEdge",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "Type",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopLeftGreen",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopLeftBlue",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopLeftAlpha",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopRightSep",
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 5,
+					Default = 0,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopRightGreen",
+					ControlGroup = 5,
+					Default = 0,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopRightBlue",
+					ControlGroup = 5,
+					Default = 0,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "TopRightAlpha",
+					ControlGroup = 5,
+					Default = 1,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomLeftSep",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 7,
+					Default = 0,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomLeftGreen",
+					ControlGroup = 7,
+					Default = 0,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomLeftBlue",
+					ControlGroup = 7,
+					Default = 0,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomRightSep",
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomRightGreen",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomRightBlue",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "BottomRightAlpha",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "GradientType",
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "Gradient",
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "GradientInterpolationMethod",
+				},
+				Input26 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "Repeat",
+				},
+				Input28 = InstanceInput {
+					SourceOp = "Background1",
+					Source = "SubPixel",
+				},
+
+				Input_LabelGlow = InstanceInput {
+					SourceOp = "Background1",
+					Source = "LabelGlow",
+				},
+				Input37 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "Blend",
+					Default = 0,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "Gain",
+					Default = 2,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "XGlowSize",
+					Default = 10,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "RedScale",
+					Default = 1,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "GreenScale",
+					Default = 1,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "BlueScale",
+					Default = 1,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "AlphaScale",
+					Default = 1,
+				},
+				Input_LabelShadow = InstanceInput {
+					SourceOp = "Background1",
+					Source = "LabelShadow",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "DropShadow1",
+					Source = "Blend",
+					Default = 0,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "DropShadow1",
+					Source = "shadowStrength",
+					Default = 0.5,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "DropShadow1",
+					Source = "shadowAngle",
+					Default = 37.5,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "DropShadow1",
+					Source = "ShadowDistance",
+					MaxScale = 0.2000000029802,
+					Default = 0.0500000007450581,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "DropShadow1",
+					Source = "shadowBlur",
+					Default = 0.550000011920929,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "DropShadow1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { -220, 49.5 },
+				Flags = {
+					AllowPan = false,
+					GridSnap = true,
+					AutoSnap = true,
+					RemoveRouters = true
+				},
+				Size = { 570.333, 141.121, 292.5, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Direct",
+				Scale = 1,
+				Offset = { 0, 0 }
+			},
+			Tools = ordered() {
+				PipeRouter1 = PipeRouter {
+					ViewInfo = PipeRouterInfo { Pos = { -220, 82.5 } },
+				},
+				Bitmap1 = BitmapMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Add" }, },
+						MaskWidth = Input { Value = 3840, },
+						MaskHeight = Input { Value = 2160, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Image = Input {
+							SourceOp = "PipeRouter1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 16.5 } },
+				},
+				Bitmap2 = BitmapMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Bitmap1",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Expression = "Bitmap1.SoftEdge", },
+						PaintMode = Input {
+							Value = FuID { "Invert" },
+							Expression = "ErodeDilate1.XAmount>0 and SoftGlow1.Blend==0 and \"Merge\" or \"Invert\"",
+						},
+						MaskWidth = Input { Value = 3840, },
+						MaskHeight = Input { Value = 2160, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Image = Input {
+							SourceOp = "ErodeDilate1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 16.5 } },
+				},
+				ErodeDilate1 = ErodeDilate {
+					Inputs = {
+						Filter = Input { Value = 3, },
+						XAmount = Input { Value = 0.005, },
+						Input = Input {
+							SourceOp = "PipeRouter1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 49.5 } },
+				},
+				Background1 = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Bitmap2",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 3840, },
+						Height = Input { Value = 2160, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 16.5 } },
+					UserControls = ordered() {
+						LabelShadow = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 5,
+							INP_Default = 1,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Shadow",
+						},
+						LabelGlow = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 7,
+							INP_Default = 1,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Soft Glow",
+						}
+					}
+				},
+				SoftGlow1 = SoftGlow {
+					Inputs = {
+						Blend = Input { Value = 0, },
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Input = Input {
+							SourceOp = "Background1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+					UserControls = ordered() {
+						Blend = {
+							LINKS_Name = "Enabled",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Default = 1,
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 1,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							CBC_TriState = false,
+						}
+					}
+				},
+				Merge1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "PipeRouter1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "SoftGlow1",
+							Source = "Output",
+						},
+						Operator = Input { Expression = "ErodeDilate1.XAmount>0 and SoftGlow1.Blend==0 and \"Under\" or \"Over\"", },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 82.5 } },
+				},
+				DropShadow1 = ofx.com.blackmagicdesign.resolvefx.DropShadow {
+					Inputs = {
+						Blend = Input { Value = 0, },
+						Source = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						shadowStrength = Input { Value = 0.5, },
+						shadowAngle = Input { Value = 37.5, },
+						ShadowDistance = Input { Value = 0.05, },
+						shadowBlur = Input { Value = 0.55, },
+						shadowColorRed = Input { Value = 0, },
+						shadowColorGreen = Input { Value = 0, },
+						shadowColorBlue = Input { Value = 0, },
+						isLegacyComp = Input { Value = 0, },
+						blendGroup = Input { Value = 0, },
+						blendIn = Input { Value = 1, },
+						blend = Input { Value = 0, },
+						ignoreContentShape = Input { Value = 0, },
+						legacyIsProcessRGBOnly = Input { Value = 0, },
+						refreshTrigger = Input { Value = 1, },
+						resolvefxVersion = Input { Value = "1.1", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 82.5 } },
+					UserControls = ordered() {
+						Blend = {
+							LINKS_Name = "Enabled",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Default = 1,
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 1,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							CBC_TriState = false,
+						}
+					}
+				}
+			},
+		}
+	},
+	ActiveTool = "Outline"
+}

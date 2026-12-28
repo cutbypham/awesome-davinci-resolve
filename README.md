@@ -19,6 +19,15 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 - [Frosted Glass](https://ko-fi.com/s/f6b8f08512) — Frosted glass blur effect preset.
 - [FFmpeg Encoder Plugin](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin) — For Resolve Studio.
 
+## Custom Templates
+
+Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` files into `Fusion/Templates/` (or double-click to install), and `.setting` files into the matching `Edit/` subfolder.
+
+- **Effects:** [chat bubble](templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) · [Outline](templates/Edit/Effects/cbp%20-%20Outline.setting) · [telescope](templates/Edit/Effects/cbp%20-%20telescope.setting) · [wide vignette](templates/Edit/Effects/cbp%20-%20wide%20vignette.setting)
+- **Titles:** [caption text](templates/Edit/Titles/cbp%20-%20caption%20text.setting)
+- **Transitions:** [eyes closing](templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) · [eyes opening](templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting)
+- **Bundles (`.drfx`):** [big face funny](templates/cbp%20-%20big%20face%20funny.drfx) · [monochrome](templates/cbp%20-%20monochrome.drfx)
+
 ## Visual
 
 - [Animated Textures](https://www.premiumbeat.com/blog/free-animated-textures/) — 18 free gritty, frame-by-frame animated texture overlays.
