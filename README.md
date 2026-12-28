@@ -33,6 +33,7 @@ Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` f
 
 ## Visual
 
+- [Destockd](https://www.destockd.com/) — Free public-domain archive footage with AI visual search (no watermarks or account).
 - [Animated Textures](https://www.premiumbeat.com/blog/free-animated-textures/) — 18 free gritty, frame-by-frame animated texture overlays.
 - [Cinepacks Free Packs](https://cinepacks.store/collections/free-packs) — Free sample overlays, transitions, LUTs, and film FX.
 
