@@ -10,12 +10,10 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 
 - [Snap Captions](https://ko-fi.com/s/67e49a15e7) — Fast, stylized captions.
 - [DaVinci Resolve AI Subtitles](https://github.com/tmoroney/auto-subs) — Python AI subtitle script for Resolve Free.
-- [Reactor](https://www.steakunderwater.com/wesuckless/viewtopic.php?t=3067) — Fusion plugin manager.
 - [ClipDock](https://github.com/Srcanesen/ClipDock) — Search & import YouTube, Pexels, and Pinterest clips (Resolve Studio).
 - [Magic Animation](https://magic-toolkit.com/magicanimate) — Animate clips and titles on the timeline without keyframes.
 - [Magic Zoom](https://magic-toolkit.com/magiczoom) — Smooth zoom and motion-blur utility without manual keyframing.
 - [Blanking Generator](https://ko-fi.com/s/9eace83843) — Custom letterbox and aspect-ratio bar generator for the Edit Page.
-- [FFmpeg Encoder Plugin](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin) — For Resolve Studio.
 
 ## Custom Templates
 
