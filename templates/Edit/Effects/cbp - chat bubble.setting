@@ -372,7 +372,7 @@
 					Clips = {
 						Clip {
 							ID = "Clip1",
-							Filename = "F:\\resource\\avata\\tplog-avata.jpg",
+							Filename = "",
 							FormatID = "JpegFormat",
 							StartFrame = -1,
 							LengthSetManually = true,
