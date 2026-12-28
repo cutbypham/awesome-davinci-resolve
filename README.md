@@ -14,7 +14,6 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 - [ClipDock](https://github.com/Srcanesen/ClipDock) — Search & import YouTube, Pexels, and Pinterest clips (Resolve Studio).
 - [Magic Animation](https://magic-toolkit.com/magicanimate) — Animate clips and titles on the timeline without keyframes.
 - [Magic Zoom](https://magic-toolkit.com/magiczoom) — Smooth zoom and motion-blur utility without manual keyframing.
-- [Editor Collection Lite](https://wipptemplates.com/product/editorcollection-lite/) — Free Edit Page pack of transitions, highlights, and motion tools.
 - [Blanking Generator](https://ko-fi.com/s/9eace83843) — Custom letterbox and aspect-ratio bar generator for the Edit Page.
 - [FFmpeg Encoder Plugin](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin) — For Resolve Studio.
 
