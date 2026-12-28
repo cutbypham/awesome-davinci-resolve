@@ -39,6 +39,8 @@ Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` f
 ## Visual
 
 - [Destockd](https://www.destockd.com/) — Free public-domain archive footage with AI visual search (no watermarks or account).
+
+  <img src="previews/destockd.png" width="500" alt="Destockd demo">
 - [Animated Textures](https://www.premiumbeat.com/blog/free-animated-textures/) — 18 free gritty, frame-by-frame animated texture overlays.
 
   <img src="https://www.premiumbeat.com/blog/wp-content/uploads/2020/10/free-gritty-textures-cover.jpg" width="500" alt="Animated Textures demo">
