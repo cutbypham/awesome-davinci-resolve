@@ -16,7 +16,6 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 - [Magic Zoom](https://magic-toolkit.com/magiczoom) — Smooth zoom and motion-blur utility without manual keyframing.
 - [Editor Collection Lite](https://wipptemplates.com/product/editorcollection-lite/) — Free Edit Page pack of transitions, highlights, and motion tools.
 - [Blanking Generator](https://ko-fi.com/s/9eace83843) — Custom letterbox and aspect-ratio bar generator for the Edit Page.
-- [Frosted Glass](https://ko-fi.com/s/f6b8f08512) — Frosted glass blur effect preset.
 - [FFmpeg Encoder Plugin](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin) — For Resolve Studio.
 
 ## Custom Templates
