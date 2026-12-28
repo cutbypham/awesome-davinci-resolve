@@ -21,9 +21,16 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 
 Personal Fusion templates included in [`templates/`](templates/). Drop `.drfx` files into `Fusion/Templates/` (or double-click to install), and `.setting` files into the matching `Edit/` subfolder.
 
-- **Effects:** [chat bubble](templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) · [Outline](templates/Edit/Effects/cbp%20-%20Outline.setting) · [telescope](templates/Edit/Effects/cbp%20-%20telescope.setting) · [wide vignette](templates/Edit/Effects/cbp%20-%20wide%20vignette.setting)
-- **Transitions:** [eyes closing](templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) · [eyes opening](templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting)
-- **Bundles (`.drfx`):** [big face funny](templates/cbp%20-%20big%20face%20funny.drfx) · [monochrome](templates/cbp%20-%20monochrome.drfx)
+| Preview | Template | Description |
+| :---: | :--- | :--- |
+| <img src="previews/chat-bubble.png" width="240" alt="chat bubble preview"> | **Effect:** [chat bubble](templates/Edit/Effects/cbp%20-%20chat%20bubble.setting) | Animated message bubble overlay (swap in your own avatar image). |
+| <img src="previews/outline.png" width="240" alt="Outline preview"> | **Effect:** [Outline](templates/Edit/Effects/cbp%20-%20Outline.setting) | Solid/colored border around cutouts with width, softness & color controls. |
+| <img src="previews/telescope.png" width="240" alt="telescope preview"> | **Effect:** [telescope](templates/Edit/Effects/cbp%20-%20telescope.setting) | Binocular/telescope POV mask with edge blur and chromatic prism rim. |
+| <img src="previews/wide-vignette.png" width="240" alt="wide vignette preview"> | **Effect:** [wide vignette](templates/Edit/Effects/cbp%20-%20wide%20vignette.setting) | Soft oval vignette with darkness, edge blur & subtle fringing. |
+| <img src="previews/eyes-closing.gif" width="240" alt="eyes closing preview"> | **Transition:** [eyes closing](templates/Edit/Transitions/cbp%20-%20eyes%20closing.setting) | Eyelid-blink transition into black with soft blur & aberration. |
+| <img src="previews/eyes-opening.gif" width="240" alt="eyes opening preview"> | **Transition:** [eyes opening](templates/Edit/Transitions/cbp%20-%20eyes%20opening.setting) | Reverse wake-up blink transition with exposure flash. |
+| <img src="previews/big-face-funny.png" width="240" alt="big face funny preview"> | **Bundle (`.drfx`):** [big face funny](templates/cbp%20-%20big%20face%20funny.drfx) | Radial face bulge/warp for quick comedic reaction punch-ins. |
+| <img src="previews/monochrome.png" width="240" alt="monochrome preview"> | **Bundle (`.drfx`):** [monochrome](templates/cbp%20-%20monochrome.drfx) | One-click black & white effect with a single saturation slider. |
 
 ## Visual
 
